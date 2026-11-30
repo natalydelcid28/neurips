@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Where to find Base Labs at NeurIPS 2026 in Sydney: the booth, evening events and research.">
+<title>Base Labs @ NeurIPS 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&family=Hanken+Grotesk:wght@400&display=swap" rel="stylesheet">
+<style>
+
+  :root {
+    /* the six Base Labs highlight colours: the only colour on the page */
+    --pink: #ffbded;
+    --blue: #81a0f2;
+    --brown: #492d2a;
+    --sky: #a0d7fe;
+    --cream: #ffebc2;
+    --green: #b7e6b0;
+
+    /* Base Labs neutrals, as on labs.baseten.co */
+    --bg: #e7e6e3;
+    --card: #f3f3f3;
+    --ink: #1f2937;
+    --logo: #22201c;
+    --line: #1f293729;
+    --soft: #56534d;
+    --btn: #ffffff;
+    --sans: "Hanken Grotesk", Arial, Helvetica, sans-serif;
+    --mono: "Geist Mono", ui-monospace, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.4; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  p, h1, h2 { margin: 0; font-weight: 400; }
+  .wrap { width: 100%; max-width: 66rem; margin: 0 auto; padding-left: max(1.5rem, env(safe-area-inset-left, 0px)); padding-right: max(1.5rem, env(safe-area-inset-right, 0px)); }
+  .mono { font-family: var(--mono); font-size: .75rem; line-height: 1.2; letter-spacing: .02em; text-transform: uppercase; }
+
+  .strip { display: flex; height: 4px; width: 100%; }
+  footer .strip { position: absolute; top: 0; left: 0; }
+  .strip i { flex: 1; }
+  .strip i:nth-child(1) { background: var(--pink); }
+  .strip i:nth-child(2) { background: var(--blue); }
+  .strip i:nth-child(3) { background: var(--brown); }
+  .strip i:nth-child(4) { background: var(--sky); }
+  .strip i:nth-child(5) { background: var(--cream); }
+  .strip i:nth-child(6) { background: var(--green); }
+
+  /* hero */
+  .hero { padding: clamp(64px, 14vh, 120px) 0 clamp(72px, 13vh, 120px); text-align: center; }
+  .mark { display: block; width: 13rem; max-width: 64%; margin: 0 auto; color: var(--logo); }
+  .mark svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .roo { display: block; width: 10rem; height: auto; margin: clamp(40px, 8vh, 72px) auto 0; overflow: visible; }
+  .roo rect { shape-rendering: crispEdges; stroke-width: 1px; vector-effect: non-scaling-stroke; paint-order: stroke; }
+  .roo:hover { animation: hop .5s steps(4, jump-none) 2; }
+  @keyframes hop { 50% { transform: translateY(-.75rem); } }
+  .tag { margin-top: 2.5rem; }
+  .hero h1 { font-size: clamp(2.25rem, 5.4vw, 3.5rem); line-height: 1.1; letter-spacing: -.02em; margin-top: 1.25rem; text-wrap: balance; }
+
+  /* the week */
+  .week { padding-bottom: 7rem; }
+  .block { padding-top: 4.5rem; }
+  .label { display: inline-block; color: var(--ink); margin-right: .75rem; }
+  .rows { margin-top: 1rem; border-bottom: 1px solid var(--line); }
+  .row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 17.5rem 6.5rem; column-gap: 1.5rem; align-items: center; padding: 1.25rem 0; border-top: 1px solid var(--line); }
+  .row > .btn, .row > .note { grid-column: 4; justify-self: end; }
+  /* where: pin, venue, street address, map link */
+  .where { grid-column: 3; display: grid; grid-template-columns: .75rem minmax(0, 1fr); column-gap: .625rem; align-items: start; }
+  .where svg { width: .75rem; height: .875rem; margin-top: .2rem; fill: var(--c); stroke: var(--ink); stroke-width: 1; }
+  .where b { display: block; font-weight: 400; font-size: 1rem; line-height: 1.3; }
+  .where .mono { display: block; color: var(--soft); margin-top: .25rem; line-height: 1.5; }
+  .where .mono .tbc { display: inline-block; margin: 0; color: var(--brown); }
+  a.where:hover b { text-decoration: underline; text-underline-offset: .2em; }
+  .where u { text-decoration: none; color: var(--ink); white-space: nowrap; }
+  .head { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; }
+  .head .where { display: inline-grid; }
+  .head .where .mono { display: inline; margin: 0 0 0 .5rem; }
+  .when { line-height: 1.5; }
+  .when span { display: block; color: var(--soft); }
+  .t { font-size: 1.375rem; line-height: 1.25; letter-spacing: -.01em; }
+  .d { font-size: .875rem; font-weight: 400; letter-spacing: .01em; color: var(--soft); margin-top: .25rem; }
+  .btn { display: inline-flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 2.25rem; min-width: 6.5rem; padding: 0 .75rem; background: var(--btn); color: var(--ink); font-size: .875rem; transition: background .2s, color .2s; }
+  .btn svg { width: 5px; height: 10px; flex: none; }
+  a.btn:hover { background: var(--c); }
+  a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .btn.off { opacity: .55; }
+  .note { color: var(--soft); white-space: nowrap; }
+  .tbc { display: inline-block; background: var(--cream); color: var(--brown); font-size: .6875rem; padding: .125rem .375rem; vertical-align: middle; white-space: nowrap; }
+  .label + .tbc { background: none; padding: 0; color: var(--soft); } /* headlines stay uncoloured */
+
+  footer { position: relative; background: var(--card); color: var(--logo); padding: 2rem 0; }
+  footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  footer .logo { display: block; width: 132px; }
+  footer .logo svg { display: block; width: 100%; height: auto; }
+  footer .mono { color: var(--soft); }
+
+  @media (max-width: 860px) {
+    .roo { width: 8rem; }
+    .row { grid-template-columns: minmax(0, 1fr) auto; row-gap: .5rem; }
+    .row > .btn, .row > .note { grid-column: 2; grid-row: 2; }
+    .when, .where { grid-column: 1 / -1; }
+    .head .where .mono { display: block; margin: .25rem 0 0; }
+    .when span { display: inline; }
+    .when span::before { content: " · "; }
+    .t { font-size: 1.25rem; }
+    .btn { min-width: 0; gap: .75rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .roo:hover { animation: none; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pin" viewBox="0 0 12 14"><path d="M6 .6a4.6 4.6 0 0 0-4.6 4.6C1.4 8.5 6 13.3 6 13.3s4.6-4.8 4.6-8.1A4.6 4.6 0 0 0 6 .6Z"/><circle cx="6" cy="5.2" r="1.2" fill="#1f2937" stroke="none"/></symbol>
+  <symbol id="chev" viewBox="0 0 5 10"><path d="M5 5L0 0V10L5 5Z" fill="currentColor"/></symbol>
+</svg>
+
+<div class="strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <a class="mark" href="https://labs.baseten.co/" aria-label="Base Labs"><svg role="img" aria-label="base labs" width="167" height="25" viewBox="0 0 167 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.57324 8.90234C4.01439 8.2265 4.68745 7.63718 5.5918 7.13574C6.51803 6.63449 7.64274 6.38385 8.96582 6.38379C10.0465 6.38379 11.0614 6.58032 12.0098 6.97266C12.9803 7.34328 13.8186 7.89938 14.5244 8.64062C15.2523 9.36004 15.826 10.2645 16.2451 11.3545C16.6642 12.4445 16.874 13.6982 16.874 15.1152C16.874 16.5541 16.6531 17.8409 16.2119 18.9746C15.7928 20.0863 15.219 21.0232 14.4912 21.7861C13.7634 22.5273 12.9148 23.0949 11.9443 23.4873C10.9959 23.8797 9.9811 24.0761 8.90039 24.0762C7.66518 24.0762 6.58363 23.8247 5.65723 23.3232C4.73117 22.8001 4.03636 22.1573 3.57324 21.3945V23.7158H0V0.170898H3.57324V8.90234ZM26.4053 6.38379C27.7286 6.38383 28.8428 6.64576 29.7471 7.16895C30.6733 7.67033 31.3679 8.27024 31.8311 8.96777V6.77637H35.4043V23.7158H31.8311V21.4268C31.3459 22.1897 30.6401 22.8218 29.7139 23.3232C28.7875 23.8246 27.6734 24.0761 26.3721 24.0762C25.2913 24.0762 24.2654 23.8902 23.2949 23.5195C22.3465 23.1271 21.5193 22.5605 20.8135 21.8193C20.1076 21.0563 19.5451 20.1187 19.126 19.0068C18.729 17.8732 18.5303 16.5759 18.5303 15.1152C18.5303 13.7201 18.7402 12.4777 19.1592 11.3877C19.6003 10.2976 20.174 9.3923 20.8799 8.67285C21.6077 7.93172 22.4462 7.36504 23.3945 6.97266C24.365 6.58032 25.3687 6.38379 26.4053 6.38379ZM44.6025 6.27441C45.4848 6.27441 46.3343 6.394 47.1504 6.63379C47.9664 6.85177 48.6832 7.18973 49.3008 7.64746C49.9404 8.08345 50.4594 8.62827 50.8564 9.28223C51.2755 9.93627 51.5401 10.6784 51.6504 11.5068H48.2422C48.0216 10.722 47.5806 10.1441 46.9189 9.77344C46.2573 9.38104 45.4523 9.1846 44.5039 9.18457C43.5996 9.18457 42.8383 9.38101 42.2207 9.77344C41.6032 10.144 41.294 10.6452 41.2939 11.2773C41.2939 11.866 41.5483 12.3025 42.0557 12.5859C42.5629 12.8692 43.3237 13.0981 44.3379 13.2725L46.0254 13.5664C47.856 13.8934 49.3229 14.4496 50.4258 15.2344C51.5286 15.9974 52.08 17.1201 52.0801 18.6025C52.0801 19.4746 51.8814 20.249 51.4844 20.9248C51.1094 21.6005 50.5913 22.1672 49.9297 22.625C49.29 23.0828 48.5399 23.4321 47.6797 23.6719C46.8417 23.9116 45.9706 24.0312 45.0664 24.0312C44.096 24.0312 43.1693 23.9116 42.2871 23.6719C41.4269 23.4321 40.6545 23.0828 39.9707 22.625C39.3091 22.1454 38.7575 21.5455 38.3164 20.8262C37.8754 20.085 37.6107 19.2345 37.5225 18.2754H40.9639C41.1182 19.2781 41.5919 20.009 42.3857 20.4668C43.1797 20.9028 44.0953 21.121 45.1318 21.1211C46.0141 21.1211 46.82 20.9465 47.5479 20.5977C48.2755 20.2489 48.6395 19.7039 48.6396 18.9629C48.6396 18.287 48.3193 17.785 47.6797 17.458C47.04 17.1093 46.1245 16.8264 44.9336 16.6084L43.2461 16.3135C41.592 16.03 40.2902 15.4957 39.3418 14.7109C38.3937 13.9262 37.92 12.8799 37.9199 11.5723C37.9199 10.7438 38.0963 10.0017 38.4492 9.34766C38.8021 8.69379 39.2766 8.1384 39.8721 7.68066C40.4897 7.22286 41.2064 6.8736 42.0225 6.63379C42.8384 6.39405 43.6984 6.27445 44.6025 6.27441ZM61.999 6.30664C63.1019 6.30664 64.1611 6.50308 65.1758 6.89551C66.1902 7.26612 67.0724 7.8328 67.8223 8.5957C68.5943 9.33695 69.2116 10.2859 69.6748 11.4414C70.1379 12.5968 70.3701 13.9265 70.3701 15.4307V16.248H57.1689C57.3233 17.7087 57.8962 18.8646 58.8887 19.7148C59.8813 20.5651 61.0287 20.9902 62.3301 20.9902C63.1903 20.9902 64.0175 20.826 64.8115 20.499C65.6055 20.172 66.2118 19.6054 66.6309 18.7988H70.2041C69.9394 19.6926 69.5318 20.4775 68.9805 21.1533C68.4291 21.8073 67.7893 22.3416 67.0615 22.7559C66.3557 23.1701 65.5833 23.4757 64.7451 23.6719C63.907 23.8898 63.0686 23.999 62.2305 23.999C61.0396 23.999 59.915 23.7911 58.8564 23.377C57.7978 22.9628 56.8712 22.3743 56.0771 21.6113C55.2831 20.8483 54.6536 19.9107 54.1904 18.7988C53.7273 17.687 53.4961 16.4333 53.4961 15.0381C53.4961 13.7085 53.7274 12.5095 54.1904 11.4414C54.6757 10.3513 55.3051 9.42418 56.0771 8.66113C56.8711 7.89821 57.7755 7.32012 58.79 6.92773C59.8266 6.51361 60.8963 6.30666 61.999 6.30664ZM95.0869 23.9307H80.7031V19.1445H95.0869V23.9307ZM104.675 14.3584H109.47V19.1445H104.675V23.9307H99.8809V4.78613H104.675V14.3584ZM119.059 23.9307H114.264V4.78613H119.059V23.9307ZM138.235 23.9307H133.441V19.1445H138.235V23.9307ZM162.207 23.9307H147.824V19.1445H162.207V23.9307ZM8.37109 9.39258C6.95943 9.39258 5.78969 9.90502 4.86328 10.9297C3.95913 11.9325 3.50686 13.3277 3.50684 15.1152C3.50684 16.9682 3.98138 18.4288 4.92969 19.4971C5.87815 20.5435 7.0256 21.0674 8.37109 21.0674C9.69427 21.0673 10.8188 20.5547 11.7451 19.5303C12.6936 18.4838 13.168 17.012 13.168 15.1152C13.1679 13.2622 12.6936 11.8453 11.7451 10.8643C10.8188 9.88335 9.69434 9.39266 8.37109 9.39258ZM27.0664 9.39258C25.6769 9.39264 24.5191 9.90508 23.5928 10.9297C22.6885 11.9543 22.2363 13.3494 22.2363 15.1152C22.2363 16.9683 22.6885 18.4288 23.5928 19.4971C24.5191 20.5435 25.6769 21.0673 27.0664 21.0674C28.3898 21.0674 29.5261 20.5435 30.4746 19.4971C31.4229 18.4288 31.8975 16.9682 31.8975 15.1152C31.8974 13.3495 31.4341 11.9543 30.5078 10.9297C29.6035 9.90502 28.456 9.39258 27.0664 9.39258ZM80.7031 19.1445H75.9092V0H80.7031V19.1445ZM143.03 19.1445H138.235V14.3584H143.03V19.1445ZM167.002 19.1445H162.207V14.3584H167.002V19.1445ZM138.235 14.3584H128.646V9.57227H138.235V14.3584ZM162.207 14.3584H152.618V9.57227H162.207V14.3584ZM61.9326 9.28223C60.7196 9.28231 59.6499 9.65336 58.7236 10.3945C57.8194 11.1357 57.2902 12.1494 57.1357 13.4355H66.6309C66.5426 12.193 66.058 11.1897 65.1758 10.4268C64.2935 9.66372 63.2119 9.28223 61.9326 9.28223ZM143.03 9.57227H138.235V4.78613H143.03V9.57227ZM152.618 9.57227H147.824V4.78613H152.618V9.57227ZM114.264 4.78613H104.675V0H114.264V4.78613ZM138.235 4.78613H123.853V0H138.235V4.78613ZM167.002 4.78613H152.618V0H167.002V4.78613Z" fill="currentColor"/>
+</svg></a>
+      <svg class="roo" viewBox="0 0 20 18" role="img" aria-label="Kangaroo"><g transform="translate(20 0) scale(-1 1)"><rect x="13" y="0" width="1" height="1" style="fill:var(--pink);stroke:var(--pink)"/><rect x="15" y="0" width="1" height="1" style="fill:var(--pink);stroke:var(--pink)"/><rect x="13" y="1" width="1" height="1" style="fill:var(--pink);stroke:var(--pink)"/><rect x="15" y="1" width="1" height="1" style="fill:var(--pink);stroke:var(--pink)"/><rect x="13" y="2" width="4" height="1" style="fill:var(--pink);stroke:var(--pink)"/><rect x="12" y="3" width="2" height="1" style="fill:var(--pink);stroke:var(--pink)"/><rect x="14" y="3" width="1" height="1" style="fill:var(--brown);stroke:var(--brown)"/><rect x="15" y="3" width="4" height="1" style="fill:var(--pink);stroke:var(--pink)"/><rect x="12" y="4" width="6" height="1" style="fill:var(--pink);stroke:var(--pink)"/><rect x="11" y="5" width="4" height="1" style="fill:var(--pink);stroke:var(--pink)"/><rect x="10" y="6" width="4" height="1" style="fill:var(--blue);stroke:var(--blue)"/><rect x="9" y="7" width="6" height="1" style="fill:var(--blue);stroke:var(--blue)"/><rect x="8" y="8" width="7" height="1" style="fill:var(--blue);stroke:var(--blue)"/><rect x="15" y="8" width="3" height="1" style="fill:var(--sky);stroke:var(--sky)"/><rect x="7" y="9" width="8" height="1" style="fill:var(--blue);stroke:var(--blue)"/><rect x="17" y="9" width="1" height="1" style="fill:var(--sky);stroke:var(--sky)"/><rect x="6" y="10" width="9" height="1" style="fill:var(--blue);stroke:var(--blue)"/><rect x="5" y="11" width="10" height="1" style="fill:var(--blue);stroke:var(--blue)"/><rect x="4" y="12" width="1" height="1" style="fill:var(--sky);stroke:var(--sky)"/><rect x="5" y="12" width="3" height="1" style="fill:var(--blue);stroke:var(--blue)"/><rect x="8" y="12" width="6" height="1" style="fill:var(--green);stroke:var(--green)"/><rect x="14" y="12" width="1" height="1" style="fill:var(--blue);stroke:var(--blue)"/><rect x="3" y="13" width="3" height="1" style="fill:var(--sky);stroke:var(--sky)"/><rect x="6" y="13" width="2" height="1" style="fill:var(--blue);stroke:var(--blue)"/><rect x="8" y="13" width="6" height="1" style="fill:var(--green);stroke:var(--green)"/><rect x="2" y="14" width="4" height="1" style="fill:var(--sky);stroke:var(--sky)"/><rect x="9" y="14" width="5" height="1" style="fill:var(--green);stroke:var(--green)"/><rect x="1" y="15" width="4" height="1" style="fill:var(--sky);stroke:var(--sky)"/><rect x="10" y="15" width="4" height="1" style="fill:var(--green);stroke:var(--green)"/><rect x="0" y="16" width="4" height="1" style="fill:var(--sky);stroke:var(--sky)"/><rect x="10" y="16" width="3" height="1" style="fill:var(--green);stroke:var(--green)"/><rect x="0" y="17" width="3" height="1" style="fill:var(--sky);stroke:var(--sky)"/><rect x="10" y="17" width="7" height="1" style="fill:var(--green);stroke:var(--green)"/></g></svg>
+      <p class="tag mono">NeurIPS 2026 · ICC Sydney · 6–12 Dec</p>
+      <h1>We're in Sydney all week.</h1>
+    </div>
+  </section>
+
+  <section class="week">
+    <div class="wrap">
+
+      <div class="block" id="booth" style="--c:var(--pink)">
+        <div class="head"><div><h2 class="label mono">:: Booth</h2> <span class="tbc mono">Stand 83</span></div><a class="where" href="https://www.google.com/maps/search/?api=1&query=ICC+Sydney+14+Darling+Drive" target="_blank" rel="noopener"><svg><use href="#pin"/></svg><span><b>ICC Sydney, exhibit hall</b><span class="mono">14 Darling Dr, Darling Harbour · <u>Map ↗</u></span></span></a></div>
+        <div class="rows">
+          <div class="row"><div class="when mono">Mon 7 Dec</div><p class="t">12pm–6pm</p></div>
+          <div class="row"><div class="when mono">Tue 8 – Thu 10 Dec</div><p class="t">10am–7pm</p></div>
+          <div class="row"><div class="when mono">Fri 11 Dec</div><p class="t">10am–4pm</p></div>
+        </div>
+      </div>
+
+      <div class="block" id="evenings" style="--c:var(--blue)">
+        <h2 class="label mono">:: Evenings</h2>
+        <div class="rows">
+          <div class="row">
+            <div class="when mono">Mon 7 Dec<span>6–9pm</span></div>
+            <div><p class="t">NeurIPS Warm Up with Blackbird and Skip</p></div>
+            <a class="where" href="https://www.google.com/maps/search/?api=1&query=Machine+Hall+183+Clarence+Street+Sydney" target="_blank" rel="noopener"><svg><use href="#pin"/></svg><span><b>Machine Hall</b><span class="mono">183 Clarence St, Sydney CBD · <u>Map ↗</u></span></span></a>
+            <a class="btn" href="https://luma.com/sbcd7naa" target="_blank" rel="noopener">RSVP <svg><use href="#chev"/></svg></a>
+          </div>
+          <div class="row">
+            <div class="when mono">Tue 8 Dec<span>6:30–9:30pm</span></div>
+            <div><p class="t">Training @ Sunset</p><p class="d">With Conviction. A DJ set, an open bar and food by the beach. Rides from the ICC are on us.</p></div>
+            <a class="where" href="https://www.google.com/maps/search/?api=1&query=Coogee+Pavilion+169+Dolphin+Street+Coogee" target="_blank" rel="noopener"><svg><use href="#pin"/></svg><span><b>Coogee Pavilion, rooftop</b><span class="mono">169 Dolphin St, Coogee · <u>Map ↗</u></span></span></a>
+            <a class="btn" href="https://luma.com/baseten26" target="_blank" rel="noopener">RSVP <svg><use href="#chev"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="block" id="research" style="--c:var(--sky)">
+        <h2 class="label mono">:: Research</h2>
+        <div class="rows">
+          <div class="row">
+            <div class="when mono">Fri 11 Dec<span>11:10am–1pm</span></div>
+            <div><p class="t">Fitting Vision Adapters at Frontier Scales</p><p class="d">Poster at the VLM4RWD workshop</p></div>
+            <div class="where"><svg><use href="#pin"/></svg><span><b>ICC Sydney, Level 2</b><span class="mono">Rooms C2.2 / C2.3</span></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="block" id="meet" style="--c:var(--green)">
+        <h2 class="label mono">:: Meet us</h2>
+        <div class="rows">
+          <div class="row">
+            <div class="when mono">Open roles</div>
+            <div><p class="t">We are hiring across the lab, in Sydney too</p></div>
+            <a class="btn" href="https://labs.baseten.co/" target="_blank" rel="noopener">Jobs <svg><use href="#chev"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <a class="logo" href="https://labs.baseten.co/" aria-label="Base Labs"><svg width="167" height="25" viewBox="0 0 167 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.57324 8.90234C4.01439 8.2265 4.68745 7.63718 5.5918 7.13574C6.51803 6.63449 7.64274 6.38385 8.96582 6.38379C10.0465 6.38379 11.0614 6.58032 12.0098 6.97266C12.9803 7.34328 13.8186 7.89938 14.5244 8.64062C15.2523 9.36004 15.826 10.2645 16.2451 11.3545C16.6642 12.4445 16.874 13.6982 16.874 15.1152C16.874 16.5541 16.6531 17.8409 16.2119 18.9746C15.7928 20.0863 15.219 21.0232 14.4912 21.7861C13.7634 22.5273 12.9148 23.0949 11.9443 23.4873C10.9959 23.8797 9.9811 24.0761 8.90039 24.0762C7.66518 24.0762 6.58363 23.8247 5.65723 23.3232C4.73117 22.8001 4.03636 22.1573 3.57324 21.3945V23.7158H0V0.170898H3.57324V8.90234ZM26.4053 6.38379C27.7286 6.38383 28.8428 6.64576 29.7471 7.16895C30.6733 7.67033 31.3679 8.27024 31.8311 8.96777V6.77637H35.4043V23.7158H31.8311V21.4268C31.3459 22.1897 30.6401 22.8218 29.7139 23.3232C28.7875 23.8246 27.6734 24.0761 26.3721 24.0762C25.2913 24.0762 24.2654 23.8902 23.2949 23.5195C22.3465 23.1271 21.5193 22.5605 20.8135 21.8193C20.1076 21.0563 19.5451 20.1187 19.126 19.0068C18.729 17.8732 18.5303 16.5759 18.5303 15.1152C18.5303 13.7201 18.7402 12.4777 19.1592 11.3877C19.6003 10.2976 20.174 9.3923 20.8799 8.67285C21.6077 7.93172 22.4462 7.36504 23.3945 6.97266C24.365 6.58032 25.3687 6.38379 26.4053 6.38379ZM44.6025 6.27441C45.4848 6.27441 46.3343 6.394 47.1504 6.63379C47.9664 6.85177 48.6832 7.18973 49.3008 7.64746C49.9404 8.08345 50.4594 8.62827 50.8564 9.28223C51.2755 9.93627 51.5401 10.6784 51.6504 11.5068H48.2422C48.0216 10.722 47.5806 10.1441 46.9189 9.77344C46.2573 9.38104 45.4523 9.1846 44.5039 9.18457C43.5996 9.18457 42.8383 9.38101 42.2207 9.77344C41.6032 10.144 41.294 10.6452 41.2939 11.2773C41.2939 11.866 41.5483 12.3025 42.0557 12.5859C42.5629 12.8692 43.3237 13.0981 44.3379 13.2725L46.0254 13.5664C47.856 13.8934 49.3229 14.4496 50.4258 15.2344C51.5286 15.9974 52.08 17.1201 52.0801 18.6025C52.0801 19.4746 51.8814 20.249 51.4844 20.9248C51.1094 21.6005 50.5913 22.1672 49.9297 22.625C49.29 23.0828 48.5399 23.4321 47.6797 23.6719C46.8417 23.9116 45.9706 24.0312 45.0664 24.0312C44.096 24.0312 43.1693 23.9116 42.2871 23.6719C41.4269 23.4321 40.6545 23.0828 39.9707 22.625C39.3091 22.1454 38.7575 21.5455 38.3164 20.8262C37.8754 20.085 37.6107 19.2345 37.5225 18.2754H40.9639C41.1182 19.2781 41.5919 20.009 42.3857 20.4668C43.1797 20.9028 44.0953 21.121 45.1318 21.1211C46.0141 21.1211 46.82 20.9465 47.5479 20.5977C48.2755 20.2489 48.6395 19.7039 48.6396 18.9629C48.6396 18.287 48.3193 17.785 47.6797 17.458C47.04 17.1093 46.1245 16.8264 44.9336 16.6084L43.2461 16.3135C41.592 16.03 40.2902 15.4957 39.3418 14.7109C38.3937 13.9262 37.92 12.8799 37.9199 11.5723C37.9199 10.7438 38.0963 10.0017 38.4492 9.34766C38.8021 8.69379 39.2766 8.1384 39.8721 7.68066C40.4897 7.22286 41.2064 6.8736 42.0225 6.63379C42.8384 6.39405 43.6984 6.27445 44.6025 6.27441ZM61.999 6.30664C63.1019 6.30664 64.1611 6.50308 65.1758 6.89551C66.1902 7.26612 67.0724 7.8328 67.8223 8.5957C68.5943 9.33695 69.2116 10.2859 69.6748 11.4414C70.1379 12.5968 70.3701 13.9265 70.3701 15.4307V16.248H57.1689C57.3233 17.7087 57.8962 18.8646 58.8887 19.7148C59.8813 20.5651 61.0287 20.9902 62.3301 20.9902C63.1903 20.9902 64.0175 20.826 64.8115 20.499C65.6055 20.172 66.2118 19.6054 66.6309 18.7988H70.2041C69.9394 19.6926 69.5318 20.4775 68.9805 21.1533C68.4291 21.8073 67.7893 22.3416 67.0615 22.7559C66.3557 23.1701 65.5833 23.4757 64.7451 23.6719C63.907 23.8898 63.0686 23.999 62.2305 23.999C61.0396 23.999 59.915 23.7911 58.8564 23.377C57.7978 22.9628 56.8712 22.3743 56.0771 21.6113C55.2831 20.8483 54.6536 19.9107 54.1904 18.7988C53.7273 17.687 53.4961 16.4333 53.4961 15.0381C53.4961 13.7085 53.7274 12.5095 54.1904 11.4414C54.6757 10.3513 55.3051 9.42418 56.0771 8.66113C56.8711 7.89821 57.7755 7.32012 58.79 6.92773C59.8266 6.51361 60.8963 6.30666 61.999 6.30664ZM95.0869 23.9307H80.7031V19.1445H95.0869V23.9307ZM104.675 14.3584H109.47V19.1445H104.675V23.9307H99.8809V4.78613H104.675V14.3584ZM119.059 23.9307H114.264V4.78613H119.059V23.9307ZM138.235 23.9307H133.441V19.1445H138.235V23.9307ZM162.207 23.9307H147.824V19.1445H162.207V23.9307ZM8.37109 9.39258C6.95943 9.39258 5.78969 9.90502 4.86328 10.9297C3.95913 11.9325 3.50686 13.3277 3.50684 15.1152C3.50684 16.9682 3.98138 18.4288 4.92969 19.4971C5.87815 20.5435 7.0256 21.0674 8.37109 21.0674C9.69427 21.0673 10.8188 20.5547 11.7451 19.5303C12.6936 18.4838 13.168 17.012 13.168 15.1152C13.1679 13.2622 12.6936 11.8453 11.7451 10.8643C10.8188 9.88335 9.69434 9.39266 8.37109 9.39258ZM27.0664 9.39258C25.6769 9.39264 24.5191 9.90508 23.5928 10.9297C22.6885 11.9543 22.2363 13.3494 22.2363 15.1152C22.2363 16.9683 22.6885 18.4288 23.5928 19.4971C24.5191 20.5435 25.6769 21.0673 27.0664 21.0674C28.3898 21.0674 29.5261 20.5435 30.4746 19.4971C31.4229 18.4288 31.8975 16.9682 31.8975 15.1152C31.8974 13.3495 31.4341 11.9543 30.5078 10.9297C29.6035 9.90502 28.456 9.39258 27.0664 9.39258ZM80.7031 19.1445H75.9092V0H80.7031V19.1445ZM143.03 19.1445H138.235V14.3584H143.03V19.1445ZM167.002 19.1445H162.207V14.3584H167.002V19.1445ZM138.235 14.3584H128.646V9.57227H138.235V14.3584ZM162.207 14.3584H152.618V9.57227H162.207V14.3584ZM61.9326 9.28223C60.7196 9.28231 59.6499 9.65336 58.7236 10.3945C57.8194 11.1357 57.2902 12.1494 57.1357 13.4355H66.6309C66.5426 12.193 66.058 11.1897 65.1758 10.4268C64.2935 9.66372 63.2119 9.28223 61.9326 9.28223ZM143.03 9.57227H138.235V4.78613H143.03V9.57227ZM152.618 9.57227H147.824V4.78613H152.618V9.57227ZM114.264 4.78613H104.675V0H114.264V4.78613ZM138.235 4.78613H123.853V0H138.235V4.78613ZM167.002 4.78613H152.618V0H167.002V4.78613Z" fill="currentColor"/>
+</svg></a>
+    <a class="mono" href="https://www.baseten.co/">A research lab by Baseten</a>
+  </div>
+</footer>
+</body>
+</html>
