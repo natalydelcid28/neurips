@@ -128,8 +128,8 @@
   @keyframes roo-hop { 50% { transform: translateY(-.75rem); } }
 
   /* week at a glance */
-  .glance { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .5rem; margin-top: 3.5rem; text-align: left; }
-  .day { background: var(--card); padding: .875rem .875rem 1rem; display: flex; flex-direction: column; gap: .75rem; }
+  .glance { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .5rem; margin-top: 3.5rem; text-align: left; }
+  .day { background: var(--card); padding: .875rem .75rem 1rem; display: flex; flex-direction: column; gap: .75rem; }
   .day > .mono { color: var(--soft); }
   .day ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .5rem; }
   .day a { display: grid; grid-template-columns: .5rem minmax(0, 1fr); column-gap: .5rem; align-items: baseline; font-size: .875rem; line-height: 1.3; }
@@ -159,6 +159,13 @@
     .cards { grid-template-columns: minmax(0, 1fr); }
     .card .t { font-size: 1.5rem; }
   }
+  @media (max-width: 1040px) {
+    .glance { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
+    .day { flex-direction: row; align-items: baseline; gap: 1rem; padding: .75rem .875rem; }
+    .day > .mono { flex: none; width: 3.25rem; }
+    .day ul { flex-direction: row; flex-wrap: wrap; gap: .375rem 1.25rem; }
+    .day small { display: inline; margin-left: .375rem; }
+  }
   @media (prefers-reduced-motion: reduce) { .roo-in, .roo { animation: none; } }
 </style>
 </head>
@@ -180,11 +187,13 @@
       <p class="tag mono">NeurIPS 2026 · ICC Sydney · 6–12 Dec</p>
       <h1>We're in Sydney all week.</h1>
       <div class="glance" aria-label="The week at a glance">
+        <div class="day"><span class="mono">Sun 6</span><ul><li><a href="#research" style="--c:var(--sky)"><b>RL in the wild<small>2–5pm</small></b></a></li></ul></div>
         <div class="day"><span class="mono">Mon 7</span><ul><li><a href="#booth" style="--c:var(--pink)"><b>Booth<small>12–6pm</small></b></a></li><li><a href="#evenings" style="--c:var(--blue)"><b>Warm Up<small>6pm</small></b></a></li></ul></div>
         <div class="day"><span class="mono">Tue 8</span><ul><li><a href="#booth" style="--c:var(--pink)"><b>Booth<small>10am–7pm</small></b></a></li><li><a href="#evenings" style="--c:var(--blue)"><b>Training @ Sunset<small>6:30pm</small></b></a></li></ul></div>
         <div class="day"><span class="mono">Wed 9</span><ul><li><a href="#booth" style="--c:var(--pink)"><b>Booth<small>10am–7pm</small></b></a></li></ul></div>
         <div class="day"><span class="mono">Thu 10</span><ul><li><a href="#booth" style="--c:var(--pink)"><b>Booth<small>10am–7pm</small></b></a></li></ul></div>
         <div class="day"><span class="mono">Fri 11</span><ul><li><a href="#booth" style="--c:var(--pink)"><b>Booth<small>10am–4pm</small></b></a></li><li><a href="#research" style="--c:var(--sky)"><b>Poster<small>11:10am</small></b></a></li></ul></div>
+        <div class="day"><span class="mono">Sat 12</span><ul><li><a href="#research" style="--c:var(--sky)"><b>Continual Learning<small>Workshop</small></b></a></li></ul></div>
       </div>
     </div>
   </section>
@@ -227,9 +236,21 @@
         <h2 class="label mono">:: Research + roles</h2>
         <div class="rows">
           <div class="row">
+            <div class="when mono">Sun 6 Dec<span>2–5pm</span></div>
+            <div><p class="t">RL in the wild: principles of post-training that work in the real world</p><p class="d">Expo workshop, with a live end-to-end RL demo</p></div>
+            <div class="where"><svg><use href="#pin"/></svg><span><b>ICC Sydney</b><span class="mono">Grand Ballroom B2–B3</span></span></div>
+            <a class="btn" href="https://neurips.cc/virtual/2026/180220" target="_blank" rel="noopener">Details <svg><use href="#chev"/></svg></a>
+          </div>
+          <div class="row">
             <div class="when mono">Fri 11 Dec<span>11:10am–1pm</span></div>
             <div><p class="t">Fitting Vision Adapters at Frontier Scales</p><p class="d">Poster at the VLM4RWD workshop</p></div>
             <div class="where"><svg><use href="#pin"/></svg><span><b>ICC Sydney, Level 2</b><span class="mono">Rooms C2.2 / C2.3</span></span></div>
+          </div>
+          <div class="row">
+            <div class="when mono">Sat 12 Dec<span>Workshop, 8am–5pm</span></div>
+            <div><p class="t">Two presentations at Continual Learning in the Era of Foundation Models and Embodied Agents</p><p class="d">Our slots are still to be announced</p></div>
+            <div class="where"><svg><use href="#pin"/></svg><span><b>ICC Sydney</b><span class="mono">Hall 3</span></span></div>
+            <a class="btn" href="https://neurips.cc/virtual/2026/workshop/137501" target="_blank" rel="noopener">Details <svg><use href="#chev"/></svg></a>
           </div>
           <div class="row" id="roles" style="--c:var(--green)">
             <div class="when mono">Open roles</div>
