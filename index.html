@@ -70,7 +70,7 @@
   /* the week */
   .week { padding-bottom: 7rem; }
   .block { padding-top: 4.5rem; }
-  .label { display: inline-block; color: var(--ink); margin-right: .75rem; }
+  .label { display: inline-block; color: var(--ink); margin-right: .75rem; font-size: clamp(1.625rem, 4vw, 2rem); font-weight: 500; line-height: 1.1; letter-spacing: -.04em; }
   .rows { margin-top: 1rem; border-bottom: 1px solid var(--line); }
   .row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 17.5rem 6.5rem; column-gap: 1.5rem; align-items: center; padding: 1.25rem 0; border-top: 1px solid var(--line); }
   .row > .btn, .row > .note { grid-column: 4; justify-self: end; }
@@ -202,7 +202,7 @@
     <div class="wrap">
 
       <div class="block" id="booth" style="--c:var(--pink)">
-        <div class="head"><div><h2 class="label mono">:: Booth</h2> <span class="tbc mono">Stand 83 · Booth 500</span></div><a class="where" href="https://www.google.com/maps/search/?api=1&query=ICC+Sydney+14+Darling+Drive" target="_blank" rel="noopener"><svg><use href="#pin"/></svg><span><b>ICC Sydney, exhibit hall</b><span class="mono">14 Darling Dr, Darling Harbour · <u>Map ↗</u></span></span></a></div>
+        <div class="head"><div><h2 class="label">Booth</h2> <span class="tbc mono">Stand 83 · Booth 500</span></div><a class="where" href="https://www.google.com/maps/search/?api=1&query=ICC+Sydney+14+Darling+Drive" target="_blank" rel="noopener"><svg><use href="#pin"/></svg><span><b>ICC Sydney, exhibit hall</b><span class="mono">14 Darling Dr, Darling Harbour · <u>Map ↗</u></span></span></a></div>
         <div class="rows">
           <div class="row"><div class="when mono">Mon 7 Dec</div><p class="t">12pm–6pm</p></div>
           <div class="row"><div class="when mono">Tue 8 – Thu 10 Dec</div><p class="t">10am–7pm</p></div>
@@ -211,7 +211,7 @@
       </div>
 
       <div class="block" id="evenings" style="--c:var(--blue)">
-        <h2 class="label mono">:: Evenings</h2>
+        <h2 class="label">Evenings</h2>
         <div class="cards">
           <article class="card" style="--c:var(--blue)">
             <div class="when mono">Mon 7 Dec<span>6–9pm</span></div>
@@ -233,7 +233,7 @@
       </div>
 
       <div class="block" id="research" style="--c:var(--sky)">
-        <h2 class="label mono">:: Research + meet us</h2>
+        <h2 class="label">Research + meet us</h2>
         <div class="rows">
           <div class="row">
             <div class="when mono">Sun 6 Dec<span>2–5pm</span></div>
